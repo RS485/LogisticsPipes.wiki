@@ -1,0 +1,7 @@
+- **Buffer Pipe**<br>
+  A pipe to be attached to an inventory that replaces old Crafting Pipe Mk2/3 buffer mechanics, but for every bounced item. That means crafting tasks should use buffers and anything bounced where it may be re-requested soon (tbd).
+- **Edit Macros on Logistics Disks**
+- **Request Pipe for the Logistics Disks only**<br>
+  The GUI should make it very easy to directly request a macro
+- **Triggering a Logistics Disks macro request with a Redstone pulse**<br>
+  Sidenote: macro requests should be made possible from the logic system [#1135](https://github.com/RS485/LogisticsPipes/issues/1135)
