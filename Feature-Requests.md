@@ -15,3 +15,5 @@
   Instead of requests going to the request pipe, sort them (maybe have a request table tab for stock-keeping?)
 - **TreeSink, TreeAnalyzer and TreeTerminus**  
   Forestry bee/tree add-on!
+- **Split stack to split crafting task**  
+  Currently when auto-crafting a stack is not split and send to multiple crafting modules/pipes of the same priority
