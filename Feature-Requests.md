@@ -49,3 +49,9 @@
   5. Would be great if the table could also access the players inventory for items when doing the crafting.
 - **Being able to change suppliers/extractor filters/crafting tables/... via OC/CC**
 - **Include upgrades and their configuration visible in the HUD**
+- **Security Station Improvements**
+  1. The per user permissions should be in a popup box, similar to that used by the request pipe.
+  2. UI elements should be clarified, the function of the Authorize and Deauthorize buttons aren't clear.
+  3. Sort the list of players so that players with permissions are shown first
+  4. Add a scroll bar to the player list.
+  5. PIN protect the configuration GUI
