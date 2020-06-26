@@ -48,3 +48,4 @@
   4. Would love a way of emptying the table back into the system after use, either with a upgrade/pipe module or as default feature inside the table.
   5. Would be great if the table could also access the players inventory for items when doing the crafting.
 - **Being able to change suppliers/extractor filters/crafting tables/... via OC/CC**
+- **Include upgrades and their configuration visible in the HUD**
