@@ -23,3 +23,5 @@
   Wait method? On request succeed/failed/postponed
 - **Make providers inventory-aware**  
   Don't multiply the provided items (don't provide from a chest with a supplier?)
+- **Have categories of items to sink/...**  
+  Possibility to define categories and apply them to item sinks
