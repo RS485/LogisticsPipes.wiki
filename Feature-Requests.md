@@ -62,3 +62,4 @@
   the module then filters the bees out, which match this filter so you can automate bee DNA manipulation/changing.
 - **Placement rules upgrade for crafting pipe**
 - **Mk2 OreDict item sink with text field and wildcard support via asterisk**
+- **Taking unrouted items entering a crafting pipe as results**
