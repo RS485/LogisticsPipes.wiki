@@ -9,5 +9,7 @@
   The top and bottom sides of the power junction aren't rotated as placed.
 - **Cancel Requests**  
   Being able to cancel any unfulfilled requests from a request pipe or request table. Probably Mk2 only.
-- **Pause Requests**
+- **Pause Requests**  
   Pause any auto-crafting and requests (what's going to happen with items in machines? maybe just no re-requesting as long as a request is paused)
+- **Request for stock-keeping**  
+  Instead of requests going to the request pipe, sort them (maybe have a request table tab for stock-keeping?)
