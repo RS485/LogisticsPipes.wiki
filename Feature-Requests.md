@@ -61,3 +61,4 @@
   You can set up 1 bee-trait per module like lifespan short (or everything else than short) or fertility min/max and so on  
   the module then filters the bees out, which match this filter so you can automate bee DNA manipulation/changing.
 - **Placement rules upgrade for crafting pipe**
+- **Mk2 OreDict item sink with text field and wildcard support via asterisk**
