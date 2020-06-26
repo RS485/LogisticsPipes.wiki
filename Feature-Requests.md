@@ -1,5 +1,6 @@
 - **Buffer Pipe**  
   A pipe to be attached to an inventory that replaces old Crafting Pipe Mk2/3 buffer mechanics, but for every bounced item. That means crafting tasks should use buffers and anything bounced where it may be re-requested soon (tbd).
+- **Crafting with fluids as results**
 - **Edit Macros on Logistics Disks**
 - **Request Pipe for the Logistics Disks only**  
   The GUI should make it very easy to directly request a macro
