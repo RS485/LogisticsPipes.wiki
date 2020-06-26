@@ -39,3 +39,5 @@
 - **Search in request pipe with JEI search synchronization**
 - **Add the possibility to 'bake' upgrades into pipes and modules in auto-crafting**  
   This would allow stuff like creating opaque pipes or adding speed modules in an automated fashion.
+- **Interactive Hud Improvements**  
+  Make the HUD interactive with the possibility to disable pipes or cancel requests and maybe configure logic?
