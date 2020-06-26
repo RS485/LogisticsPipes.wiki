@@ -21,3 +21,5 @@
   Splits the available items to provide to requesters equally (can be implemented with "Split stack to split crafting task")
 - **Have a CC/OC events from peripheral**  
   Wait method? On request succeed/failed/postponed
+- **Make providers inventory-aware**  
+  Don't multiply the provided items (don't provide from a chest with a supplier?)
