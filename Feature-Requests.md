@@ -28,3 +28,4 @@
 - **Have an upgrade/pipe/addon to firewall pipe to increase routing cost**  
   Same as with the inventory system connector, but without the inventory system connector
 - **Weighted Terminus module**
+- **Add hasDestination for item in CC/OC interface**
