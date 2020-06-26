@@ -32,3 +32,5 @@
 - **Add hasDestination for item in CC/OC interface**
 - **Automatically adjust recipe in crafting pipe when recipe in crafting table changed**
 - **Being able to upgrade chassis pipes in place**
+- **Special assembly table handling for crafting recipes**  
+  Selecting and deselecting the required output
