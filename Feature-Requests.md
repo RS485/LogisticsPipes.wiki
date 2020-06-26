@@ -41,3 +41,9 @@
   This would allow stuff like creating opaque pipes or adding speed modules in an automated fashion.
 - **Interactive Hud Improvements**  
   Make the HUD interactive with the possibility to disable pipes or cancel requests and maybe configure logic?
+- **Logistics Request Table Improvements**  
+  1. Item movement features from Vanilla, NEI and Inventory Tweaks is currently not working in the table. As a result, I can't use shift+click, alt+click, shift+alt+click, scrollwheel and/or middle mouse button in the table to move items between the inventory of the player and table. This makes it extremely painfull to request large amount of items for the player to bring along.
+  2. It would be great if the table was split into zones so you could use the mousewheel to change the current item page (in addition to the buttons) and NEI/Inventory Tweaks movement of items between inventorys based on the position of the mouse in the GUI
+  3. I can't currently use the vanilla feature of holding the left or right mouse button when dragging items into the crafting grid. The system only works with the old behaviour, and it would be great if this feature would work propperly.
+  4. Would love a way of emptying the table back into the system after use, either with a upgrade/pipe module or as default feature inside the table.
+  5. Would be great if the table could also access the players inventory for items when doing the crafting.
