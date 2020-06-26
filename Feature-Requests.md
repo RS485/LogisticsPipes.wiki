@@ -7,3 +7,7 @@
   Sidenote: macro requests should be made possible from the logic system [#1135](https://github.com/RS485/LogisticsPipes/issues/1135)
 - **Make power junction's texture facing-aware**  
   The top and bottom sides of the power junction aren't rotated as placed.
+- **Cancel Requests**  
+  Being able to cancel any unfulfilled requests from a request pipe or request table. Probably Mk2 only.
+- **Pause Requests**
+  Pause any auto-crafting and requests (what's going to happen with items in machines? maybe just no re-requesting as long as a request is paused)
