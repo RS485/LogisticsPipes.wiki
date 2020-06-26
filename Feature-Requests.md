@@ -34,3 +34,6 @@
 - **Being able to upgrade chassis pipes in place**
 - **Special assembly table handling for crafting recipes**  
   Selecting and deselecting the required output
+- **More sorting/search options for request pipes**  
+  By name, By amount, ascending, descending
+- **Search in request pipe with JEI search synchronization**
