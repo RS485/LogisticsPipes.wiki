@@ -29,3 +29,4 @@
   Same as with the inventory system connector, but without the inventory system connector
 - **Weighted Terminus module**
 - **Add hasDestination for item in CC/OC interface**
+- **Automatically adjust recipe in crafting pipe when recipe in crafting table changed**
