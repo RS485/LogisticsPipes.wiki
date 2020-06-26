@@ -56,3 +56,6 @@
   4. Add a scroll bar to the player list.
   5. PIN protect the configuration GUI
 - **CC/OC based crafting**
+- **BeeTrait supplier(/sink?) Module**  
+  You can set up 1 bee-trait per module like lifespan short (or everything else than short) or fertility min/max and so on  
+  the module then filters the bees out, which match this filter so you can automate bee DNA manipulation/changing.
