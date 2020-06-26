@@ -17,3 +17,5 @@
   Forestry bee/tree add-on!
 - **Split stack to split crafting task**  
   Currently when auto-crafting a stack is not split and send to multiple crafting modules/pipes of the same priority
+- **Split stacks to provide multiple suppliers**  
+  Splits the available items to provide to requesters equally (can be implemented with "Split stack to split crafting task")
