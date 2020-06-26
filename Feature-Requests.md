@@ -25,3 +25,5 @@
   Don't multiply the provided items (don't provide from a chest with a supplier?)
 - **Have categories of items to sink/...**  
   Possibility to define categories and apply them to item sinks
+- **Have an upgrade/pipe/addon to firewall pipe to increase routing cost**  
+  Same as with the inventory system connector, but without the inventory system connector
