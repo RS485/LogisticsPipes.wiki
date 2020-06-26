@@ -13,3 +13,5 @@
   Pause any auto-crafting and requests (what's going to happen with items in machines? maybe just no re-requesting as long as a request is paused)
 - **Request for stock-keeping**  
   Instead of requests going to the request pipe, sort them (maybe have a request table tab for stock-keeping?)
+- **TreeSink, TreeAnalyzer and TreeTerminus**  
+  Forestry bee/tree add-on!
