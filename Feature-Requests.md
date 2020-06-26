@@ -37,5 +37,5 @@
 - **More sorting/search options for request pipes**  
   By name, By amount, ascending, descending
 - **Search in request pipe with JEI search synchronization**
-- **Add machine that can automate the addition and removal of modules**
+- **Add machine that can automate the addition and removal of modules**  
   This would allow stuff like creating opaque pipes or adding speed modules in an automated fashion.
