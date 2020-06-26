@@ -55,3 +55,4 @@
   3. Sort the list of players so that players with permissions are shown first
   4. Add a scroll bar to the player list.
   5. PIN protect the configuration GUI
+- **CC/OC based crafting**
