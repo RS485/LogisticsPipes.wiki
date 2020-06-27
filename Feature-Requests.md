@@ -67,3 +67,5 @@
 - **Allow ItemSinks to ignore damage values/metadata**
 - **Enable/Disable HUD with a keystroke**
 - **Allow LP Power routing through a tesseract/with a tesseract as an energy source**
+- **Damage-based item sink module**  
+  Sink one item with min/max value for damage
