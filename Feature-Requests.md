@@ -69,3 +69,5 @@
 - **Allow LP Power routing through a tesseract/with a tesseract as an energy source**
 - **Damage-based item sink module**  
   Sink one item with min/max value for damage
+- **New supplier pipe GUI**  
+  Better usability, probably more items to be supplied at once, higher stack sizes for supply items
