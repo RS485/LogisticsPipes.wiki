@@ -71,3 +71,5 @@
   Sink one item with min/max value for damage
 - **New supplier pipe GUI**  
   Better usability, probably more items to be supplied at once, higher stack sizes for supply items
+- **Configuration exchange on player connection**  
+  opaque: Not sending any items in the pipes to the client.. etc.
