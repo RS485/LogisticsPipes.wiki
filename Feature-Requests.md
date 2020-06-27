@@ -65,3 +65,4 @@
 - **Taking unrouted items entering a crafting pipe as results**
 - **CC/OC fluid pipe interaction**
 - **Allow ItemSinks to ignore damage values/metadata**
+- **Enable/Disable HUD with a keystroke**
