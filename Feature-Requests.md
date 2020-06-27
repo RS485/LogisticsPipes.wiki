@@ -66,3 +66,4 @@
 - **CC/OC fluid pipe interaction**
 - **Allow ItemSinks to ignore damage values/metadata**
 - **Enable/Disable HUD with a keystroke**
+- **Allow LP Power routing through a tesseract/with a tesseract as an energy source**
