@@ -90,3 +90,4 @@
 - **Have a GUI on the logistics programmer showing the recipe of the compiled item**
 - **Make GUIs only send configuration changes on close**
 - **Make Crafting Table and Pipes a bit harder to break**
+- **Allow specifying timeouts on crafting/request tasks**
