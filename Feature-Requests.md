@@ -77,3 +77,4 @@
   Forge API has `net.minecraftforge.fml.client.IModGuiFactory` for that.
 - **Clicking Save when naming Satellite Pipes should close the naming dialog**
 - **Double-clicking an entry in the satellite selection dialog should close the dialog**
+- **Sneaky Upgrades should work with non-item-sinking modules**
