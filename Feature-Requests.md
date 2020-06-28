@@ -102,3 +102,4 @@
 - **Sync items in pipes less and suppress in HS tubes**  
   let the client do the calculations… the client is mostly right anyway
 - **Highspeed pipes going up or down**
+- **Compact Machines Compatibility**
