@@ -76,3 +76,4 @@
 - **Add in-game configuration options**  
   Forge API has `net.minecraftforge.fml.client.IModGuiFactory` for that.
 - **Clicking Save when naming Satellite Pipes should close the naming dialog**
+- **Double-clicking an entry in the satellite selection dialog should close the dialog**
