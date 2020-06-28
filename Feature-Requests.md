@@ -85,3 +85,5 @@
   they should stay invisible until they hit a routed pipe without an opaque upgrade
 - **Make it easier to specify the amount of items in configuration of pipes/modules**
 - **Have a configuration option to toggle LP Guide handout**
+- **Firewall pipe with direction**  
+  e.g. to allow traveling items in one-direction only
