@@ -75,3 +75,4 @@
   opaque: Not sending any items in the pipes to the client.. etc.
 - **Add in-game configuration options**  
   Forge API has `net.minecraftforge.fml.client.IModGuiFactory` for that.
+- **Clicking Save when naming Satellite Pipes should close the naming dialog**
