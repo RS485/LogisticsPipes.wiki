@@ -96,3 +96,4 @@
 - **Save work state**  
   So that LP will continue working on crafting tasks/etc after a server restart  
   Hardly dependent on a cancel tasks option (see above)
+- **It would be great to have an option/config (or button in GUI) to disable Search Bar autofocus**
