@@ -81,3 +81,5 @@
 - **Add back power transportation**
 - **Add custom tick timer to modules/pipes**  
   to be able to adjust, if performance problems arise
+- **Make traveling items invisible on entering routed pipe with opaque upgrade**  
+  they should stay invisible until they hit a routed pipe without an opaque upgrade
