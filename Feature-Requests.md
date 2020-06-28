@@ -78,3 +78,4 @@
 - **Clicking Save when naming Satellite Pipes should close the naming dialog**
 - **Double-clicking an entry in the satellite selection dialog should close the dialog**
 - **Sneaky Upgrades should work with non-item-sinking modules**
+- **Add back power transportation**
