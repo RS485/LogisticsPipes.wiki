@@ -103,3 +103,5 @@
   let the client do the calculations… the client is mostly right anyway
 - **Highspeed pipes going up or down**
 - **Compact Machines Compatibility**
+- **add 'regulator' upgrade for sink and retrieve cards/pipes**  
+  would change behaviour to act like old'good'e rp2 regulator where to items are sinked only when exact amount no more no less can be inserted into inventory, for retriever don't pull until exact amount is present to pull, possible option for match singe slot or all slots to match requirements.
