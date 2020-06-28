@@ -92,3 +92,4 @@
 - **Make Crafting Table and Pipes a bit harder to break**
 - **Allow specifying timeouts on crafting/request tasks**
 - **Add "fluid amount sign" capability to sign creator**
+- **Action Speed Upgrade should be applicable to Fluid Extractor Pipes**
