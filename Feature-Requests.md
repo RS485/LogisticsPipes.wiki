@@ -87,3 +87,4 @@
 - **Have a configuration option to toggle LP Guide handout**
 - **Firewall pipe with direction**  
   e.g. to allow traveling items in one-direction only
+- **Have a GUI on the logistics programmer showing the recipe of the compiled item**
