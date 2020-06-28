@@ -99,3 +99,5 @@
 - **It would be great to have an option/config (or button in GUI) to disable Search Bar autofocus**
 - **Add fluid modules**  
   make chassis hold fluids… multiple fluids
+- **Sync items in pipes less and suppress in HS tubes**  
+  let the client do the calculations… the client is mostly right anyway
