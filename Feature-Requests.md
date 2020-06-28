@@ -93,3 +93,6 @@
 - **Allow specifying timeouts on crafting/request tasks**
 - **Add "fluid amount sign" capability to sign creator**
 - **Action Speed Upgrade should be applicable to Fluid Extractor Pipes**
+- **Save work state**  
+  So that LP will continue working on crafting tasks/etc after a server restart  
+  Hardly dependent on a cancel tasks option (see above)
