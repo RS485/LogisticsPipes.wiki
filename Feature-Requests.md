@@ -79,3 +79,5 @@
 - **Double-clicking an entry in the satellite selection dialog should close the dialog**
 - **Sneaky Upgrades should work with non-item-sinking modules**
 - **Add back power transportation**
+- **Add custom tick timer to modules/pipes**  
+  to be able to adjust, if performance problems arise
