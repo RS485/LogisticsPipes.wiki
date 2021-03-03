@@ -42,7 +42,7 @@ Below the HTML comment starts the text content of the page, parsed as defined be
 
 `_` or `*` → Italic  
 `**` → Bold  
-
+ 
 
 `#` up to `#####` → Header paragraph
 
